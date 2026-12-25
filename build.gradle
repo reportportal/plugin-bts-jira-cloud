@@ -97,7 +97,7 @@ tasks.register('generateMarketplaceManifest') {
             license      : 'Apache-2.0',
             category     : 'bug-tracking',
             compatibility: [reportportal: '>=25.1'],
-            homepage     : 'https://github.com/reportportal/plugin-bts-jira-cloud',
+            homepage     : 'https://reportportal.io/docs/integrations/bug-tracking/AtlassianJiraCloud/',
             access       : 'public',
     ]
     inputs.property('manifest', manifest)
